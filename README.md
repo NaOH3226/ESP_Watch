@@ -28,7 +28,7 @@ docker compose up -d --build
 ## 0. 获取代码
 
 ```bash
-git clone https://github.com/NaOH3326/ESP_Watch.git
+git clone https://github.com/NaOH3226/ESP_Watch.git
 cd ESP_Watch
 ```
 
